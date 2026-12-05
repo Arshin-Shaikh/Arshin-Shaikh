@@ -14,9 +14,9 @@
 
 ## 🚀 About Me
 
-- 🎓 Computer Engineering Graduate from **A.C. Patil College of Engineering**
+- 🎓 Computer Engineering Graduate from **A.C. Patil College of Engineering** (**year: 2026**)
 - 🌐 Completed learning **HTML, CSS & JavaScript**
-- ⚡ Currently exploring **MERN Stack Development**
+- ⚡ Currently exploring **MERN Stack Development** 
 - 💡 Passionate about building interactive and user-friendly web applications
 - 🌱 Always learning, experimenting, and improving my development skills
 - 🎯 Goal: Become a skilled Full Stack Developer
