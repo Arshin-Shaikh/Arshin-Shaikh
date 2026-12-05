@@ -14,7 +14,7 @@
 
 ## 🚀 About Me
 
-- 🎓 Computer Engineering Graduate from **A.C. Patil College of Engineering** (**year: 2026**)
+- 🎓 Computer Engineering Graduate from **A.C. Patil College of Engineering** **October 2026**
 - 🌐 Completed learning **HTML, CSS & JavaScript**
 - ⚡ Currently exploring **MERN Stack Development** 
 - 💡 Passionate about building interactive and user-friendly web applications
